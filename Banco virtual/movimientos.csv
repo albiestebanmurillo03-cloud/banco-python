@@ -1,0 +1,5 @@
+usuario_id,fecha,tipo,descripcion,cantidad,saldo_resultante
+1,08/12/2026 15:48:54,TRANSFERENCIA,Transferencia a 3145694 | hola,-20000.0,1480000.0
+1,08/12/2026 16:00:10,TRANSFERENCIA A AHORROS,Dinero enviado desde saldo principal,100000,0
+1,08/12/2026 16:06:44,TRANSFERENCIA,Transferencia a 321449495 | hola loca,-123455.0,1256545.0
+1,08/12/2026 16:09:34,TRANSFERENCIA,Transferencia a 45678899 | hola loca,-12345.0,1244200.0

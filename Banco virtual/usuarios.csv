@@ -1,0 +1,2 @@
+id,nombre,documento,usuario,correo,telefono,salt,contrasena_hash,saldo,ahorros,tarjeta_demo,fecha_creacion,estado
+1,Leyenda,123456787,l7,,,2541bb709a7c0a2746fbad0e7652d655,48ef24197bdfad5f8ca1ae87dd1592a286e614931bc18ab8a588179cf189c2a8,1244200.0,100000.0,AUR-FC78DD18,08/12/2026 15:47,activo
